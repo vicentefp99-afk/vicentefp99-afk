@@ -1,0 +1,37 @@
+## Vicente Fernández Pérez
+
+**SOC / DFIR analyst · Malware analysis · AI security** — Málaga, Spain · open to remote roles
+
+Engineer moving into cybersecurity from industrial control systems. I analyse malware, write
+detections that come with tests, and build LLM tools for security teams with the same care for
+how they can be attacked.
+
+> **ES:** Analista de ciberseguridad (SOC, DFIR y análisis de malware) con base en ingeniería y
+> sistemas de control industrial. Español nativo e inglés C1. Disponible para trabajo en remoto.
+
+### Projects
+
+| Repository | What it shows |
+| --- | --- |
+| [detection-rules](https://github.com/vicentefp99-afk/detection-rules) | 15 Sigma and 5 YARA rules mapped to ATT&CK (Office initial access, LSASS, Kerberoasting, DCSync, ransomware prep) with true/false-positive tests and conversion to Splunk and Defender XDR KQL |
+| [soc-triage-toolkit](https://github.com/vicentefp99-afk/soc-triage-toolkit) | Sigma hunting over exported endpoint logs that rebuilds the attack chain, plus IoC extraction, SSH brute-force detection and Windows timelines |
+| [llm-alert-triage-agent](https://github.com/vicentefp99-afk/llm-alert-triage-agent) | LLM agent that triages SOC alerts with read-only tools, validated output and prompt-injection guardrails |
+| [llm-redteam-eval](https://github.com/vicentefp99-afk/llm-redteam-eval) | Bilingual (EN/ES) red-team bench for LLM apps: injection, data exfiltration, jailbreaks |
+
+### Certifications and training
+
+- CompTIA Security+
+- Diploma de Experto en Ingeniería Inversa e Inteligencia Malware — Universidad de Málaga (2026)
+- IBM AI Engineering Professional Certificate
+- AI Agents & Agentic Design Patterns (DeepLearning.AI) · AI Agents in Python (Vanderbilt University)
+- Google Advanced Data Analytics
+- BSc Energy Engineering — Universidad de Málaga · English C1 (Cambridge)
+
+### Tools
+
+`Python` `Sigma` `YARA` `MITRE ATT&CK` `Splunk` `Microsoft Sentinel / Defender XDR` `CAPE Sandbox`
+`VirusTotal` `Ghidra` `Wireshark` `LangChain` `LangGraph` `Anthropic / OpenAI APIs` `Docker` `Git`
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/vicente-fern%C3%A1ndez-p%C3%A9rez-84962b1aa/) · vicentefp.99@gmail.com
