@@ -11,6 +11,15 @@ how they can be attacked.
 
 ### Projects
 
+I built these on my own over the past year, alongside the malware analysis diploma and the AI
+engineering and agents courses listed below. They lived on my laptop until I realised how much
+showing your work in public matters when you are looking for a job, so in December 2026 I cleaned
+them up and published them all at once. New work goes up here as I do it.
+
+> **ES:** Proyectos que he ido desarrollando por mi cuenta durante el último año, en paralelo al
+> título de Experto en Malware y a la formación en IA. Los tenía en local; los he publicado todos
+> juntos en diciembre de 2026 al darme cuenta de lo importante que es enseñar el trabajo en abierto.
+
 | Repository | What it shows |
 | --- | --- |
 | [detection-rules](https://github.com/vicentefp99-afk/detection-rules) | 15 Sigma and 5 YARA rules mapped to ATT&CK (Office initial access, LSASS, Kerberoasting, DCSync, ransomware prep) with true/false-positive tests and conversion to Splunk and Defender XDR KQL |
