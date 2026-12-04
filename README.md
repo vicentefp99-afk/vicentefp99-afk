@@ -30,7 +30,7 @@ them up and published them all at once. New work goes up here as I do it.
 ### Certifications and training
 
 - CompTIA Security+
-- Diploma de Experto en Ingeniería Inversa e Inteligencia Malware — Universidad de Málaga (2026)
+- Diploma de Experto en Ingeniería Inversa e Inteligencia Malware — Universidad de Málaga (2026, final module: threat intelligence with Google Threat Intelligence)
 - IBM AI Engineering Professional Certificate
 - AI Agents & Agentic Design Patterns (DeepLearning.AI) · AI Agents in Python (Vanderbilt University)
 - Google Advanced Data Analytics
@@ -38,7 +38,7 @@ them up and published them all at once. New work goes up here as I do it.
 
 ### Tools
 
-`Python` `Sigma` `YARA` `MITRE ATT&CK` `Splunk` `Microsoft Sentinel / Defender XDR` `CAPE Sandbox`
+`Python` `Google Threat Intelligence` `Sigma` `YARA` `MITRE ATT&CK` `Splunk` `Microsoft Sentinel / Defender XDR` `CAPE Sandbox`
 `VirusTotal` `Ghidra` `Wireshark` `LangChain` `LangGraph` `Anthropic / OpenAI APIs` `Docker` `Git`
 
 ### Contact
